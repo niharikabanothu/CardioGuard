@@ -1,0 +1,36 @@
+# data & artifacts
+data/
+runs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# figures (keep assets/ which is tracked)
+figures/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
